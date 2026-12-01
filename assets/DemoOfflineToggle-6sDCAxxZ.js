@@ -1,0 +1,1 @@
+import{r as i,i as o,j as f,e as l}from"./index-Db2nDdtF.js";function r(){const[e,n]=i.useState(o());function s(){const t=!e;l(t),n(t)}return f.jsx("button",{type:"button",className:"btn ghost","aria-pressed":e,onClick:s,children:e?"📶 Wieder online":"📴 Offline testen"})}export{r as default};
